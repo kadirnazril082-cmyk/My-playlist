@@ -1,0 +1,7 @@
+{
+  "appId": "com.myplaylist.app",
+  "appName": "my playlist",
+  "webDir": "www",
+  "backgroundColor": "#000000",
+  "server": { "androidScheme": "https" }
+}
